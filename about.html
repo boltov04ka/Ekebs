@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>О компании</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="google_translate_element"></div>
+    <div class="topline">
+      <div class="topline-inner">
+        <a href="about.html">О компании</a>
+        <a href="#partners">Партнёры</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand-logo" href="index.html"><img src="images/brand-logo.png" alt="Swiss Aqua Technologies"></a>
+      <button class="menu-toggle" aria-label="Открыть меню" onclick="document.body.classList.toggle('menu-open')">☰</button>
+      <nav class="main-nav">
+        <div class="nav-item">
+          <a href="brands.html">Бренды</a>
+          <div class="dropdown">
+            <a href="brands.html#sat">SAT</a>
+            <a href="brands.html#kalyxx">KalyxX</a>
+            <a href="brands.html#ultimax">Ultimax</a>
+            <a href="brands.html#pedicure">Pedicure Shower</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="products.html">Продукты</a>
+          <div class="dropdown">
+            <a href="products.html#showers">Душевые системы</a>
+            <a href="products.html#faucets">Смесители</a>
+            <a href="products.html#bathroom">Сантехника и аксессуары</a>
+            <a href="products.html#kalyxx">Продукты KalyxX</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="technology.html">Технологии</a>
+          <div class="dropdown">
+            <a href="ips.html">IonPolarization System</a>
+            <a href="ofs.html">OptimFlush System</a>
+            <a href="wcs.html">WaterCare System</a>
+          </div>
+        </div>
+        <a href="solutions.html">Решения</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="header-tools">
+        <select id="languageSelect" aria-label="Выбрать язык" onchange="changeLanguage(this.value)">
+          <option value="ru">Русский</option>
+          <option value="kk">Қазақша</option>
+          <option value="be">Беларуская</option>
+          <option value="ky">Кыргызча</option>
+          <option value="uz">Oʻzbekcha</option>
+          <option value="tg">Тоҷикӣ</option>
+        </select>
+        <a class="search-link" href="products.html" aria-label="Поиск">⌕</a>
+      </div>
+    </header>
+    <div class="pagehead">
+      <h1>О компании</h1>
+    </div>
+    <section class="welcome">
+      <div class="welcome-photo"><img src="images/family-water.webp" alt="Семья проводит время у воды"></div>
+      <div class="welcome-text">
+        <div class="section-kicker">SWISS AQUA TECHNOLOGIES</div>
+        <h2>Технологии для воды и современного дома</h2>
+        <p>
+          Мы объединяем технологии, практичный дизайн и заботу о ресурсах. Наши решения помогают сделать ванную комнату удобнее, а использование воды — рациональнее.
+        </p>
+        <p>
+          Наша цель — беречь этот ценный ресурс и предлагать клиентам современные решения для чистой воды, комфорта и экономии.
+        </p>
+        <a class="text-link" href="technology.html">Наши технологии →</a>
+      </div>
+    </section>
+    <footer>
+      <div>
+        <h3>Будущее умного дома</h3>
+        <p>Swiss Aqua Technologies</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>info@swiss-aqua.com</p>
+      </div>
+      <p>© 2026 Swiss Aqua Technologies</p>
+    </footer>
+    <script src="script.js"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </body>
+</html>

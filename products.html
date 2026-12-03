@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Продукты</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="google_translate_element"></div>
+    <div class="topline">
+      <div class="topline-inner">
+        <a href="about.html">О компании</a>
+        <a href="#partners">Партнёры</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand-logo" href="index.html"><img src="images/brand-logo.png" alt="Swiss Aqua Technologies"></a>
+      <button class="menu-toggle" aria-label="Открыть меню" onclick="document.body.classList.toggle('menu-open')">☰</button>
+      <nav class="main-nav">
+        <div class="nav-item">
+          <a href="brands.html">Бренды</a>
+          <div class="dropdown">
+            <a href="brands.html#sat">SAT</a>
+            <a href="brands.html#kalyxx">KalyxX</a>
+            <a href="brands.html#ultimax">Ultimax</a>
+            <a href="brands.html#pedicure">Pedicure Shower</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="products.html">Продукты</a>
+          <div class="dropdown">
+            <a href="products.html#showers">Душевые системы</a>
+            <a href="products.html#faucets">Смесители</a>
+            <a href="products.html#bathroom">Сантехника и аксессуары</a>
+            <a href="products.html#kalyxx">Продукты KalyxX</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="technology.html">Технологии</a>
+          <div class="dropdown">
+            <a href="ips.html">IonPolarization System</a>
+            <a href="ofs.html">OptimFlush System</a>
+            <a href="wcs.html">WaterCare System</a>
+          </div>
+        </div>
+        <a href="solutions.html">Решения</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="header-tools">
+        <select id="languageSelect" aria-label="Выбрать язык" onchange="changeLanguage(this.value)">
+          <option value="ru">Русский</option>
+          <option value="kk">Қазақша</option>
+          <option value="be">Беларуская</option>
+          <option value="ky">Кыргызча</option>
+          <option value="uz">Oʻzbekcha</option>
+          <option value="tg">Тоҷикӣ</option>
+        </select>
+        <a class="search-link" href="products.html" aria-label="Поиск">⌕</a>
+      </div>
+    </header>
+    <div class="pagehead">
+      <h1>Категории товаров</h1>
+    </div>
+    <section class="categories-section product-catalog">
+      <div class="category-grid">
+        <a id="faucets" class="category-card" href="#faucets">
+          <img src="images/sat-faucets.png" alt="Смеситель SAT" loading="lazy">
+          <span>Смесители</span>
+        </a>
+        <a id="accessories" class="category-card" href="#accessories">
+          <img src="images/sat-accessories.webp" alt="Аксессуары для ванной SAT" loading="lazy">
+          <span>Аксессуары</span>
+        </a>
+        <a id="enclosures" class="category-card" href="#enclosures">
+          <img src="images/sat-shower-enclosures.webp" alt="Душевой уголок SAT" loading="lazy">
+          <span>Душевые уголки</span>
+        </a>
+        <a id="furniture" class="category-card" href="#furniture">
+          <img src="images/sat-bathroom-furniture.webp" alt="Мебель для ванной SAT" loading="lazy">
+          <span>Мебель для ванной</span>
+        </a>
+        <a id="sanitary" class="category-card" href="#sanitary">
+          <img src="images/sat-sanitary.webp" alt="Сантехника SAT" loading="lazy">
+          <span>Сантехника</span>
+        </a>
+        <a id="siphons" class="category-card" href="#siphons">
+          <img src="images/sat-siphons.webp" alt="Сифон SAT" loading="lazy">
+          <span>Сифоны</span>
+        </a>
+        <a id="showers" class="category-card" href="#showers">
+          <img src="images/sat-showers.webp" alt="Душевая система SAT" loading="lazy">
+          <span>Душевые системы</span>
+        </a>
+        <a id="baths" class="category-card" href="#baths">
+          <img src="images/sat-bathtubs.webp" alt="Ванна SAT" loading="lazy">
+          <span>Ванны</span>
+        </a>
+        <a class="category-card" href="brands.html#ultimax">
+          <img src="images/ultimax.webp" alt="Сантехника Ultimax" loading="lazy">
+          <span>Ultimax</span>
+        </a>
+        <a id="kalyxx" class="category-card" href="brands.html#kalyxx">
+          <img src="images/kalyxx-products.webp" alt="Продукты KalyxX" loading="lazy">
+          <span>Продукты KalyxX</span>
+        </a>
+        <a class="category-card" href="brands.html#pedicure">
+          <img src="images/pedicure-shower.webp" alt="Душ Pedicure Shower" loading="lazy">
+          <span>Pedicure Shower</span>
+        </a>
+      </div>
+    </section>
+    <footer>
+      <div>
+        <h3>Будущее умного дома</h3>
+        <p>Swiss Aqua Technologies</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>info@swiss-aqua.com</p>
+      </div>
+      <p>© 2026 Swiss Aqua Technologies</p>
+    </footer>
+    <script src="script.js"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </body>
+</html>

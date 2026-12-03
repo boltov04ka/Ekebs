@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Swiss Aqua Technologies — СНГ</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="topline">
+      <div class="topline-inner">
+        <a href="about.html">О компании</a>
+        <a href="#partners">Партнёры</a>
+        <a href="contacts.html">Контакты</a>
+      </div>
+    </div>
+    <header class="site-header">
+      <a class="brand-logo" href="index.html"><img src="images/brand-logo.png" alt="Swiss Aqua Technologies"></a>
+      <button class="menu-toggle" aria-label="Открыть меню" onclick="document.body.classList.toggle('menu-open')">☰</button>
+      <nav class="main-nav">
+        <div class="nav-item">
+          <a href="brands.html">Бренды</a>
+          <div class="dropdown">
+            <a href="brands.html#sat">SAT</a>
+            <a href="brands.html#kalyxx">KalyxX</a>
+            <a href="brands.html#ultimax">Ultimax</a>
+            <a href="brands.html#pedicure">Pedicure Shower</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="products.html">Продукты</a>
+          <div class="dropdown">
+            <a href="products.html#showers">Душевые системы</a>
+            <a href="products.html#faucets">Смесители</a>
+            <a href="products.html#bathroom">Сантехника и аксессуары</a>
+            <a href="products.html#kalyxx">Продукты KalyxX</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="technology.html">Технологии</a>
+          <div class="dropdown">
+            <a href="ips.html">IonPolarization System</a>
+            <a href="ofs.html">OptimFlush System</a>
+            <a href="wcs.html">WaterCare System</a>
+          </div>
+        </div>
+        <a href="solutions.html">Решения</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="header-tools">
+        <select id="languageSelect" aria-label="Выбрать язык" onchange="changeLanguage(this.value)">
+          <option value="ru">Русский</option>
+          <option value="kk">Қазақша</option>
+          <option value="be">Беларуская</option>
+          <option value="ky">Кыргызча</option>
+          <option value="uz">Oʻzbekcha</option>
+          <option value="tg">Тоҷикӣ</option>
+        </select>
+        <a class="search-link" href="products.html" aria-label="Поиск">⌕</a>
+      </div>
+    </header>
+    <div id="google_translate_element"></div>
+    <main>
+      <section class="hero-slider">
+        <div class="slides">
+          <div class="slide" data-lang="ru" data-kind="water">
+            <img src="images/hero-water-ru.jpg" alt="Вода — источник жизни" fetchpriority="high">
+            <a class="hero-cta-hotspot" href="about.html" aria-label="О компании"></a>
+          </div>
+          <div class="slide" data-lang="ru" data-kind="kalyxx">
+            <img src="images/hero-kalyxx-ru.jpg" alt="KalyxX Active — защита воды от накипи">
+            <a class="hero-cta-hotspot hero-cta-hotspot--ips" href="ips.html" aria-label="IPS KalyxX Active"></a>
+          </div>
+          <div class="slide" data-lang="kk" data-kind="water">
+            <img src="images/hero-water-kk.jpg" alt="Су — өмірдің негізгі көзі">
+            <a class="hero-cta-hotspot" href="about.html" aria-label="О компании"></a>
+          </div>
+          <div class="slide" data-lang="kk" data-kind="kalyxx">
+            <img src="images/hero-kalyxx-kk.jpg" alt="KalyxX Active — суды әктас шөгінділерінен қорғау">
+            <a class="hero-cta-hotspot hero-cta-hotspot--ips" href="ips.html" aria-label="IPS KalyxX Active"></a>
+          </div>
+          <div class="slide" data-lang="be" data-kind="water">
+            <img src="images/hero-water-be.jpg" alt="Вада — асноўная крыніца жыцця">
+            <a class="hero-cta-hotspot" href="about.html" aria-label="О компании"></a>
+          </div>
+          <div class="slide" data-lang="be" data-kind="kalyxx">
+            <img src="images/hero-kalyxx-be.jpg" alt="KalyxX Active — абарона ад вапняковых адкладаў">
+            <a class="hero-cta-hotspot hero-cta-hotspot--ips" href="ips.html" aria-label="IPS KalyxX Active"></a>
+          </div>
+          <div class="slide" data-lang="ky" data-kind="water">
+            <img src="images/hero-water-ky.jpg" alt="Суу — жашоонун негизги булагы">
+            <a class="hero-cta-hotspot" href="about.html" aria-label="О компании"></a>
+          </div>
+          <div class="slide" data-lang="ky" data-kind="kalyxx">
+            <img src="images/hero-kalyxx-ky.jpg" alt="KalyxX Active — акиташтан коргоо">
+            <a class="hero-cta-hotspot hero-cta-hotspot--ips" href="ips.html" aria-label="IPS KalyxX Active"></a>
+          </div>
+          <div class="slide" data-lang="uz" data-kind="water">
+            <img src="images/hero-water-uz.jpg" alt="Suv — hayotning asosiy manbai">
+            <a class="hero-cta-hotspot" href="about.html" aria-label="О компании"></a>
+          </div>
+          <div class="slide" data-lang="uz" data-kind="kalyxx">
+            <img src="images/hero-kalyxx-uz.jpg" alt="KalyxX Active — ohak qatlamidan himoya">
+            <a class="hero-cta-hotspot hero-cta-hotspot--ips" href="ips.html" aria-label="IPS KalyxX Active"></a>
+          </div>
+          <div class="slide" data-lang="tg" data-kind="water">
+            <img src="images/hero-water-tg.jpg" alt="Об — манбаи асосии ҳаёт">
+            <a class="hero-cta-hotspot" href="about.html" aria-label="О компании"></a>
+          </div>
+          <div class="slide" data-lang="tg" data-kind="kalyxx">
+            <img src="images/hero-kalyxx-tg.jpg" alt="KalyxX Active — ҳифзи об аз оҳаксанг">
+            <a class="hero-cta-hotspot hero-cta-hotspot--ips" href="ips.html" aria-label="IPS KalyxX Active"></a>
+          </div>
+        </div>
+        <button class="slider-arrow prev" aria-label="Назад">‹</button>
+        <button class="slider-arrow next" aria-label="Вперёд">›</button>
+        <div class="slider-dots"></div>
+        <div class="slider-count">
+          <span class="current-slide">01</span>
+          /
+          <span class="slider-count-total">02</span>
+        </div>
+      </section>
+      <section class="intro-section">
+        <div class="section-kicker">SWISS AQUA TECHNOLOGIES</div>
+        <h1>Вода — источник жизни</h1>
+        <p class="lead">
+          Наша цель — беречь этот ценный ресурс и предлагать клиентам современные решения для чистой воды, комфорта и экономии.
+        </p>
+        <a class="outline-btn" href="about.html">О компании</a>
+      </section>
+      <section class="kalyxx-feature">
+        <div class="kalyxx-copy">
+          <div class="section-kicker">ИННОВАЦИИ ДЛЯ ВОДЫ</div>
+          <h2>KalyxX Active</h2>
+          <h3>Защита от накипи и активация воды</h3>
+          <p>
+            Оригинальное вихревое устройство для структурирования воды помогает защищать оборудование от известкового налёта. Заявленная эффективность — до 90%.
+          </p>
+          <a class="red-btn" href="ips.html">УЗНАТЬ О KALYXX ACTIVE</a>
+        </div>
+        <div class="kalyxx-mark"><img src="https://drive.google.com/thumbnail?id=1bTVR0Po48OHe5f9Ff_rDq2uqkTHbI647&sz=w900" alt="KalyxX"></div>
+      </section>
+      <section class="welcome">
+        <div class="welcome-photo"><img src="images/family-water.webp" alt="Вода — источник жизни"></div>
+        <div class="welcome-text">
+          <div class="section-kicker">SWISS AQUA TECHNOLOGIES</div>
+          <h2>Инновации для современного дома</h2>
+          <p>
+            Мы объединяем технологии, практичный дизайн и заботу о ресурсах. Наши решения помогают сделать ванную комнату удобнее, а использование воды — рациональнее.
+          </p>
+          <a class="text-link" href="technology.html">Наши технологии →</a>
+        </div>
+      </section>
+      <section class="tech-section">
+        <div class="section-kicker">НАШИ РАЗРАБОТКИ</div>
+        <h2>Технологии</h2>
+        <div class="tech-grid">
+          <a href="ips.html">
+            <img src="https://drive.google.com/thumbnail?id=1V1M_J_3fog8I6rTW4_X9fKTXOkHLhU1n&sz=w900" alt="IPS">
+            <h3>IonPolarization System</h3>
+            <p>Технология обработки воды</p>
+          </a>
+          <a href="ofs.html">
+            <img src="images/ofs-technology.svg" alt="OFS">
+            <h3>OptimFlush System</h3>
+            <p>Эффективное использование воды</p>
+          </a>
+          <a href="wcs.html">
+            <img src="https://drive.google.com/thumbnail?id=1V1M_J_3fog8I6rTW4_X9fKTXOkHLhU1n&sz=w900" alt="WCS">
+            <h3>WaterCare System</h3>
+            <p>Решения для ухода за водой</p>
+          </a>
+        </div>
+      </section>
+      <section class="brands-section">
+        <div class="section-kicker">НАШ ПОРТФЕЛЬ</div>
+        <h2>Наши бренды</h2>
+        <div class="brand-grid">
+          <a class="brand-card" href="brands.html#sat"><img src="https://drive.google.com/thumbnail?id=1V1M_J_3fog8I6rTW4_X9fKTXOkHLhU1n&sz=w900" alt="SAT"></a>
+          <a class="brand-card" href="brands.html#kalyxx"><img src="https://drive.google.com/thumbnail?id=1bTVR0Po48OHe5f9Ff_rDq2uqkTHbI647&sz=w900" alt="KalyxX"></a>
+          <a class="brand-card" href="brands.html#ultimax"><img src="https://drive.google.com/thumbnail?id=1cis6iHQzVtcy2jCVfoki_LroF5FZoK_h&sz=w900" alt="Ultimax"></a>
+          <a class="brand-card" href="brands.html#pedicure">
+            <img src="https://drive.google.com/thumbnail?id=1KrWonPnOQWBxfWvJlk_v93Ke42hBn8SF&sz=w900" alt="Pedicure Shower">
+          </a>
+        </div>
+        <a class="text-link" href="brands.html">Все бренды →</a>
+      </section>
+      <section class="categories-section">
+        <div class="section-kicker">КАТАЛОГ</div>
+        <h2>Категории продукции</h2>
+        <div class="category-grid">
+          <a class="category-card" href="products.html#faucets">
+            <img src="images/sat-faucets.png" alt="Смеситель SAT" loading="lazy">
+            <span>Смесители</span>
+          </a>
+          <a class="category-card" href="products.html#accessories">
+            <img src="images/sat-accessories.webp" alt="Аксессуары для ванной SAT" loading="lazy">
+            <span>Аксессуары</span>
+          </a>
+          <a class="category-card" href="products.html#enclosures">
+            <img src="images/sat-shower-enclosures.webp" alt="Душевой уголок SAT" loading="lazy">
+            <span>Душевые уголки</span>
+          </a>
+          <a class="category-card" href="products.html#furniture">
+            <img src="images/sat-bathroom-furniture.webp" alt="Мебель для ванной SAT" loading="lazy">
+            <span>Мебель для ванной</span>
+          </a>
+          <a class="category-card" href="products.html#sanitary">
+            <img src="images/sat-sanitary.webp" alt="Сантехника SAT" loading="lazy">
+            <span>Сантехника</span>
+          </a>
+          <a class="category-card" href="products.html#siphons">
+            <img src="images/sat-siphons.webp" alt="Сифон SAT" loading="lazy">
+            <span>Сифоны</span>
+          </a>
+          <a class="category-card" href="products.html#showers">
+            <img src="images/sat-showers.webp" alt="Душевая система SAT" loading="lazy">
+            <span>Душевые системы</span>
+          </a>
+          <a class="category-card" href="products.html#baths">
+            <img src="images/sat-bathtubs.webp" alt="Ванна SAT" loading="lazy">
+            <span>Ванны</span>
+          </a>
+          <a class="category-card" href="brands.html#ultimax">
+            <img src="images/ultimax.webp" alt="Сантехника Ultimax" loading="lazy">
+            <span>Ultimax</span>
+          </a>
+          <a class="category-card" href="brands.html#kalyxx">
+            <img src="images/kalyxx-products.webp" alt="Продукты KalyxX" loading="lazy">
+            <span>Продукты KalyxX</span>
+          </a>
+          <a class="category-card" href="brands.html#pedicure">
+            <img src="images/pedicure-shower.webp" alt="Душ Pedicure Shower" loading="lazy">
+            <span>Pedicure Shower</span>
+          </a>
+        </div>
+        <a class="outline-btn" href="products.html">Вся продукция</a>
+      </section>
+      <section class="partners-section" id="partners">
+        <div class="section-kicker">СОТРУДНИЧЕСТВО</div>
+        <h2>Наши партнёры</h2>
+        <div class="partners-grid">
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1SxfPtXyC_TUMWiM_U48t4juJxnHuphfT&sz=w900" alt="Siko" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1w_q2KMNGddYFrh-oO9WTTosXsuGfByFf&sz=w900" alt="Livea" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1evg9LOTU0bHNnhxeYB38Bwwb1o7jxJAR&sz=w900" alt="American Standard" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1sJtO-P01Ym0n1xVSaZigx_EEmd2g615d&sz=w900" alt="Aquanex" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1KTx4fB-OfykxWyMTRFed72mPnL6NOEef&sz=w900" alt="Cerygres" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1EfvgpUTueY8hYa3Gm8mkKdM-jBw85Wkg&sz=w900" alt="Otto" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1litq0KHQsfvGckppMjBlA7YQKgSKmk97&sz=w900" alt="Jaukurai" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=15wQsNk6p2TNJj1ZrwHMMhDKZYkrLujy7&sz=w900" alt="Mavi" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1qUCzKr5OxrDe-bfuXr05Wk_bgP_plTkM&sz=w900" alt="Winfair" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1q8CXyoe4lo6p28QQ5_lmuC-Sq3uc_s-b&sz=w900" alt="Nyga" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1KUejxcntNCV05VD1cl56C6WsxDz-ZOXp&sz=w900" alt="Akem Kimya" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1mCm4GnAX7ogfi3f-FYqB5mIMSLDgyJ3v&sz=w900" alt="Aquanalisis" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1DB3zOj7xNQV7POTg5VO833oJw9KvgS4V&sz=w900" alt="LaVie" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1kNJeGTv2OP9ARt8Twlt24vDVqemizZfn&sz=w900" alt="Lazord" loading="lazy">
+          </div>
+          <div class="partner-logo">
+            <img src="https://drive.google.com/thumbnail?id=1vxz2nMSy5KFN6QL43jWshLCPP2zb2fbE&sz=w900" alt="Aquanorden" loading="lazy">
+          </div>
+        </div>
+      </section>
+      <section class="bottom-cta">
+        <div>
+          <h2>Откройте новые возможности воды</h2>
+          <p>Изучите технологии и решения Swiss Aqua Technologies.</p>
+        </div>
+        <a class="red-btn" href="contacts.html">СВЯЗАТЬСЯ С НАМИ</a>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-brand">
+        <img src="images/brand-logo.png" alt="Swiss Aqua Technologies">
+        <p>Технологии для воды и современного дома.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <a href="brands.html">Бренды</a>
+        <a href="products.html">Продукты</a>
+        <a href="technology.html">Технологии</a>
+      </div>
+      <div>
+        <h4>Технологии</h4>
+        <a href="ips.html">IPS</a>
+        <a href="ofs.html">OFS</a>
+        <a href="wcs.html">WCS</a>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <a href="contacts.html">Связаться с нами</a>
+        <p>Swiss Aqua Technologies AG</p>
+      </div>
+      <div class="copyright">© 2026 Swiss Aqua Technologies</div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </body>
+</html>
